@@ -1,0 +1,13 @@
+{
+  "name": "royal-cleaning-service",
+  "version": "1.0.0",
+  "description": "Premium responsive website for Royal Cleaning Service",
+  "scripts": {
+    "dev": "npx serve -s .",
+    "start": "npx serve -s ."
+  },
+  "author": "Royal Cleaning Service",
+  "license": "MIT",
+  "keywords": ["cleaning", "website", "responsive", "premium"],
+  "dependencies": {}
+}
